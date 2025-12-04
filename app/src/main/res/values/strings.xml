@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gestor de Entrenamientos</string>
+    <string name="desc_imagen_entrenamiento">Imagen del entrenamiento</string>
+    <string name="action_add">Añadir</string>
+</resources>
